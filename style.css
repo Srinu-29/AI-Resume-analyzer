@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    padding: 30px 15px;
+    color: #222;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #2446a6;
+}
+
+.container > p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #2446a6;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #2446a6;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status {
+    margin: 15px 0;
+    text-align: center;
+}
+
+#results {
+    margin-top: 25px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+#results h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+#results ul {
+    padding-left: 22px;
+}
+
+#results li {
+    margin-bottom: 6px;
+}
+
+#score {
+    font-size: 30px;
+    font-weight: bold;
+    color: #2446a6;
+}
+
+#summary {
+    line-height: 1.6;
+}

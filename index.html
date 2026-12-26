@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Resume Analyzer</h1>
+        <p>Analyze your resume against any job description using AI.</p>
+
+        <div class="form-group">
+            <label for="resume">Your Resume</label>
+            <textarea
+                id="resume"
+                placeholder="Paste your resume here..."
+            ></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="jobDescription">Job Description</label>
+            <textarea
+                id="jobDescription"
+                placeholder="Paste the job description here..."
+            ></textarea>
+        </div>
+
+        <button id="analyzeBtn" onclick="analyzeResume()">
+            Analyze Resume
+        </button>
+
+        <p id="status"></p>
+
+        <div id="results" hidden>
+            <h2>Analysis Results</h2>
+
+            <h3>Match Score</h3>
+            <div id="score"></div>
+
+            <h3>Matching Skills</h3>
+            <ul id="matchingSkills"></ul>
+
+            <h3>Missing Skills</h3>
+            <ul id="missingSkills"></ul>
+
+            <h3>Strengths</h3>
+            <ul id="strengths"></ul>
+
+            <h3>Improvements</h3>
+            <ul id="improvements"></ul>
+
+            <h3>Summary</h3>
+            <p id="summary"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
